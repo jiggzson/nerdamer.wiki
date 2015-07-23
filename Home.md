@@ -3,7 +3,7 @@
 
 | File name        | Functionality                          | Dependencies           |
 |------------------|----------------------------------------|------------------------|
-| nerdamer.core.js | Core functions and parsing             |                        |
+| [nerdamer.core.js](https://github.com/jiggzson/nerdamer/wiki/nerdamer.core.js) | Core functions and parsing             |                        |
 | Algebra.js       | Finding roots,factoring,and  expanding | nerdamer.core.js       |
 | Calculus.js      | Integration and differentiation        | nerdamer.core.js       |
 | Solve.js         | Solving equations                      | Algebra.js Calculus.js |
