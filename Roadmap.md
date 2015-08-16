@@ -1,6 +1,6 @@
 #Roadmap for features and bugs
 * Finish integration add-on
-* Add tests for each line of code
+* Add tests for each line of code **In progress by brosnanyuen**
 * Fix complex numbers and exponents [#13](https://github.com/jiggzson/nerdamer/issues/13)
 * Extend javascript's infinity
 * Add partial fraction expansion
