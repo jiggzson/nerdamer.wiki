@@ -6,3 +6,4 @@ As you can see some of the basic functions work. However, exp,sin,cos are not wo
  The other problems I face are euler's identity[Bug #13](https://github.com/jiggzson/nerdamer/issues/13).   
 Also any equation of the form (a+bi)^(f(x)) is wrong.  
  I will have to correct JavaScript's infinity to produce the correct behaviour.
+- Brosnan Yuen
