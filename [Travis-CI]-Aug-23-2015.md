@@ -12,13 +12,14 @@ language: node_js
 node_js:
   - "0.12"
   - "0.11"
+  - "0.10"
 before_install:
   - npm install -g npm
 before_script:
   - npm install -g grunt-cli
 ```
 
-The language of the tests is set to node.js which is javascript. The versions 0.11 and 0.12 tell it to only run tests under those. npm install -g grunt-cli tells it to install grunt before running the script.
+The language of the tests is set to node.js which is javascript. The versions 0.10, 0.11, 0.12 tell it to only run tests under those. npm install -g grunt-cli tells it to install grunt before running the script.
 
 **package.json**
 
@@ -59,7 +60,7 @@ The language of the tests is set to node.js which is javascript. The versions 0.
         "grunt-contrib-qunit": "~0.7.0"
     },
     "engines": {
-        "node": ">=0.11.0"
+        "node": ">=0.10.0"
     }
 }
 ```
