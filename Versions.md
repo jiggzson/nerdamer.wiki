@@ -5,7 +5,7 @@
 
 #0.5.7
 * At integration branch
-* Not stable
+* **Not stable**
 * Integration features
 * Will merge into 0.5.8
 
@@ -13,3 +13,4 @@
 * Heavy development branch
 * At dev branch
 * Will merge with 0.5.7
+* **Not stable**
