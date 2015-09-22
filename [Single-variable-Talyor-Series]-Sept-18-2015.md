@@ -30,7 +30,7 @@ var staylor =  function(expression,varin,point,iterations) {
         throw new Error('Must be number > 1');
     }
 
-    subs = {};
+    var subs = {};
     subs[varin.text()] = point.copy();
     //Generate first term
     var terms = [ _.parse(expression.copy(), subs)];
