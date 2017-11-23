@@ -9,3 +9,4 @@
 * ~~Fix latex generator broken [#4](https://github.com/jiggzson/nerdamer/issues/4)~~ Use asciimath
 * Solve equations with powers
 * Support units
+* Create simplify function
