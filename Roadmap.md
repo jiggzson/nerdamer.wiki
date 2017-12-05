@@ -10,3 +10,5 @@
 * Solve equations with powers
 * Support units
 * Create simplify function
+* Implement inverse laplace
+* Implement limits
