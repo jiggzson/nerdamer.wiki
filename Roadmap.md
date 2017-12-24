@@ -12,3 +12,4 @@
 * Create simplify function
 * Implement inverse laplace
 * Implement limits
+* Unify all external functions into one object
